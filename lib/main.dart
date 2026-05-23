@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:restext/home_view.dart';
+import 'package:restext/views/Dashpoard_View.dart';
 
 void main() {
   runApp(const MyApp());
@@ -16,7 +16,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const HomeView(),
+      home: const DashpoardView(),
     );
   }
 }
