@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:restext/core/helper_res.dart';
+import 'package:restext/widgets/adabtive_layout.dart';
 
 class DashpoardView extends StatelessWidget {
   const DashpoardView({super.key});
@@ -8,12 +8,7 @@ class DashpoardView extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('Dashboard View')),
-      body: Center(
-        child: Text(
-          'Welcome to the Dashboard View!',
-          style: TextStyle(fontSize: HelperRes.getresponsivefont(context, size: 24)),
-        ),
-      ),
+      body: AdabtiveLayout(mobilelayout: (context)=>SizedBox(), tabletlayout: (context)=>SizedBox(), desktoplayout: (context)=>SizedBox())
     );
   }
 }
