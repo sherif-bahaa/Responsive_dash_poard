@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:restext/views/dashpoard_descktop_layout.dart';
 import 'package:restext/widgets/adabtive_layout.dart';
+import 'package:restext/widgets/custome_drawer.dart';
 
 class DashpoardView extends StatelessWidget {
   const DashpoardView({super.key});
@@ -7,9 +9,12 @@ class DashpoardView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Dashboard View')),
-      body: AdabtiveLayout(mobilelayout: (context)=>SizedBox(), tabletlayout: (context)=>SizedBox(), desktoplayout: (context)=>SizedBox())
+      // appBar: AppBar(title: const Text('Dashboard View')),
+      body: AdabtiveLayout(
+        mobilelayout: (context) => SizedBox(),
+        tabletlayout: (context) => const CustomeDrawer(),
+        desktoplayout: (context) => const DashpoardDescktopLayout(),
+      ),
     );
   }
 }
-
