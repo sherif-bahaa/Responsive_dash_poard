@@ -10,15 +10,32 @@ class DashpoardDescktopLayout extends StatelessWidget {
     return Row(
       children: [
         Expanded(child: const CustomeDrawer()),
-        SizedBox(width: 32),
+        SizedBox(width: 16),
+        Expanded(
+          flex: 3,
+          child: Padding(
+            padding: const EdgeInsets.only(top: 16),
+            child: Column(
+              children: [
+                Expanded(child: AllExpenses()),
+                const SizedBox(height: 16),
+                //Expanded(child: AllExpenses()),
+              ],
+            ),
+          ),
+        ),
+        SizedBox(width: 16),
         Expanded(
           flex: 2,
-          child: Column(
-            children: [
-              Expanded(child: AllExpenses()),
-              const SizedBox(height: 32),
-              Expanded(child: AllExpenses()),
-            ],
+          child: Padding(
+            padding: const EdgeInsets.only(top: 16),
+            child: Column(
+              children: [
+                Expanded(child: AllExpenses()),
+                const SizedBox(height: 16),
+                Expanded(child: AllExpenses()),
+              ],
+            ),
           ),
         ),
       ],

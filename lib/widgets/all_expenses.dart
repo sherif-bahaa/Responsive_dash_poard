@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:restext/core/App_assets.dart';
+
 import 'package:restext/widgets/all_expenses_header.dart';
-import 'package:restext/widgets/card_expenses.dart';
+
+import 'package:restext/widgets/list_view_all_expenses.dart';
 
 class AllExpenses extends StatelessWidget {
   const AllExpenses({super.key});
@@ -11,7 +12,6 @@ class AllExpenses extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.only(right: 16.0),
       child: Container(
-        //color: Colors.white,
         decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(16),
           color: Colors.white,
@@ -23,7 +23,7 @@ class AllExpenses extends StatelessWidget {
               child: const AllExpensesHeader(),
             ),
             const SizedBox(height: 16),
-            const CardExpenses(image: Assets.imagesIncome),
+            const ListViewAllExpenses(),
           ],
         ),
       ),
