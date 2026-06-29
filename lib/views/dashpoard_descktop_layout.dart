@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:restext/widgets/all_expenses.dart';
 import 'package:restext/widgets/custome_drawer.dart';
+import 'package:restext/widgets/quick_invoice.dart';
 
 class DashpoardDescktopLayout extends StatelessWidget {
   const DashpoardDescktopLayout({super.key});
@@ -17,9 +18,9 @@ class DashpoardDescktopLayout extends StatelessWidget {
             padding: const EdgeInsets.only(top: 16),
             child: Column(
               children: [
-                Expanded(child: AllExpenses()),
+              const  AllExpenses(),
                 const SizedBox(height: 16),
-                //Expanded(child: AllExpenses()),
+                const QuickInvoice(),
               ],
             ),
           ),

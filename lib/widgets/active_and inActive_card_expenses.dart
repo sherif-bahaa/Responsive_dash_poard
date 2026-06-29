@@ -56,10 +56,13 @@ class ActiveCardExpenses extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 8),
-                    Text(
-                      cardInfo.price,
-                      style: HelperRes.styleSemiBold20.copyWith(
-                        color: Colors.white,
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 16.0),
+                      child: Text(
+                        cardInfo.price,
+                        style: HelperRes.styleSemiBold20.copyWith(
+                          color: Colors.white,
+                        ),
                       ),
                     ),
                   ],
@@ -112,10 +115,13 @@ class InActiveExpensesItem extends StatelessWidget {
                     const SizedBox(height: 8),
                     Text(cardInfo.date, style: HelperRes.styleRegular14),
                     const SizedBox(height: 8),
-                    Text(
-                      cardInfo.price,
-                      style: HelperRes.styleSemiBold20.copyWith(
-                        color: const Color.fromARGB(255, 93, 177, 237),
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 16.0),
+                      child: Text(
+                        cardInfo.price,
+                        style: HelperRes.styleSemiBold20.copyWith(
+                          color: const Color.fromARGB(255, 93, 177, 237),
+                        ),
                       ),
                     ),
                   ],
