@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:restext/core/helper_res.dart';
 import 'package:restext/widgets/invoice_header.dart';
 import 'package:restext/widgets/invoice_list_view.dart';
+import 'package:restext/widgets/quick_invoice_form.dart';
 
 class QuickInvoice extends StatelessWidget {
   const QuickInvoice({super.key});
@@ -22,6 +23,14 @@ class QuickInvoice extends StatelessWidget {
             padding: const EdgeInsets.all(8.0),
             child: const InvoiceListView(),
           ),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 8.0),
+            child: const Divider(
+              color: Color.fromARGB(255, 208, 208, 208),
+              height: 24,
+            ),
+          ),
+          const QuickInvoiceForm(),
 
           // const Divider(color: Color.fromARGB(255, 208, 208, 208), height: 1),
         ],
