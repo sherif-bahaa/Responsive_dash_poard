@@ -9,7 +9,6 @@ class MyRealCard extends StatelessWidget {
     return Column(
       mainAxisAlignment: MainAxisAlignment.start,
       children: [
-        SizedBox(height: 16),
         Align(
           alignment: AlignmentGeometry.centerLeft,
           child: Text(
@@ -19,7 +18,7 @@ class MyRealCard extends StatelessWidget {
         ),
         SizedBox(height: 8),
         AspectRatio(
-          aspectRatio: 420 / 215,
+          aspectRatio: 415 / 215,
           child: Container(
             decoration: BoxDecoration(
               image: DecorationImage(

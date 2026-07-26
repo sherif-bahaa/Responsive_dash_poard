@@ -15,7 +15,7 @@ class _ListViewAllExpensesState extends State<ListViewAllExpenses> {
   final List<CardExpensesModel> cardInfoList = const [
     CardExpensesModel(
       image: Assets.imagesMoneys,
-      title: "Expense",
+      title: "Balance",
       date: "april 2026",
       price: r'$2000',
     ),

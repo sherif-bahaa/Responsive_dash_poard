@@ -7,7 +7,7 @@ class ListDoteIndecator extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Row(
-      mainAxisAlignment: MainAxisAlignment.center,
+      mainAxisAlignment: MainAxisAlignment.start,
       children: List.generate(3, (index) {
         return Padding(
           padding: const EdgeInsets.symmetric(horizontal: 4.0),
