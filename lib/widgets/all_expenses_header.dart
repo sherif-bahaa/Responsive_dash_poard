@@ -9,7 +9,7 @@ class AllExpensesHeader extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        Text('All Expenses', style: HelperRes.styleSemiBold16),
+        Text('All Expenses', style: HelperRes.styleSemiBold16(context)),
         const Spacer(),
         Container(
           padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
@@ -21,7 +21,7 @@ class AllExpensesHeader extends StatelessWidget {
             children: [
               Text(
                 'Monthly',
-                style: HelperRes.styleMedium20.copyWith(
+                style: HelperRes.styleMedium20(context).copyWith(
                   color: Colors.grey[600],
                 ),
               ),

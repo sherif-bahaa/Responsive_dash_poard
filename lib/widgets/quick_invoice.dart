@@ -51,7 +51,7 @@ class LatestTransaction extends StatelessWidget {
         child: Text(
           textAlign: TextAlign.left,
           "Latest Transactions",
-          style: HelperRes.styleSemiBold16.copyWith(
+          style: HelperRes.styleSemiBold16(context).copyWith(
             color: Colors.black,
             fontWeight: FontWeight.w500,
           ),

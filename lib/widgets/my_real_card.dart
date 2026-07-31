@@ -13,7 +13,9 @@ class MyRealCard extends StatelessWidget {
           alignment: AlignmentGeometry.centerLeft,
           child: Text(
             "My Card",
-            style: HelperRes.styleSemiBold18.copyWith(color: Color(0xFF064061)),
+            style: HelperRes.styleSemiBold18(
+              context,
+            ).copyWith(color: Color(0xFF064061)),
           ),
         ),
         SizedBox(height: 8),
@@ -41,16 +43,16 @@ class MyRealCard extends StatelessWidget {
                             alignment: AlignmentGeometry.centerLeft,
                             child: Text(
                               "Name card",
-                              style: HelperRes.styleRegular16.copyWith(
-                                color: Colors.white,
-                              ),
+                              style: HelperRes.styleRegular16(
+                                context,
+                              ).copyWith(color: Colors.white),
                             ),
                           ),
                           Text(
                             "sherif bahaa",
-                            style: HelperRes.styleMedium20.copyWith(
-                              color: Colors.white,
-                            ),
+                            style: HelperRes.styleMedium20(
+                              context,
+                            ).copyWith(color: Colors.white),
                           ),
                         ],
                       ),
@@ -67,26 +69,26 @@ class MyRealCard extends StatelessWidget {
                     padding: const EdgeInsets.only(right: 16),
                     child: Text(
                       "0918 8124 0042 8129",
-                      style: HelperRes.styleSemiBold24.copyWith(
-                        color: Colors.white,
-                      ),
+                      style: HelperRes.styleSemiBold24(
+                        context,
+                      ).copyWith(color: Colors.white),
                     ),
                   ),
                 ),
-                SizedBox(height: 16),
+                Flexible(child: SizedBox(height: 16)),
                 Align(
                   alignment: AlignmentGeometry.centerRight,
                   child: Padding(
                     padding: const EdgeInsets.only(right: 16),
                     child: Text(
                       "12/20 - 124",
-                      style: HelperRes.styleRegular16.copyWith(
-                        color: Colors.white,
-                      ),
+                      style: HelperRes.styleRegular16(
+                        context,
+                      ).copyWith(color: Colors.white),
                     ),
                   ),
                 ),
-                SizedBox(height: 20),
+               
               ],
             ),
           ),

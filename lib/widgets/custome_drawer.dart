@@ -26,13 +26,15 @@ class _CustomeDrawerState extends State<CustomeDrawer> {
   @override
   Widget build(BuildContext context) {
     return Container(
+      width: MediaQuery.of(context).size.width * 0.7,
       color: Colors.white,
       child: Center(
         child: CustomScrollView(
           slivers: [
             SliverToBoxAdapter(
               child: Padding(
-                padding: const EdgeInsets.only(left: 16.0),
+                padding: const EdgeInsets.only(left: 0.0),
+                
                 child: UserInfoListTile(
                   image: Assets.imagesFrame,
                   title: 'Sherif Bahaa',
@@ -66,18 +68,22 @@ class _CustomeDrawerState extends State<CustomeDrawer> {
               hasScrollBody: false,
               child: Column(
                 children: [
-                  Expanded(child: SizedBox(
-                    height: 10,
-                  )),
+                  Expanded(child: SizedBox(height: 10)),
                   ListTile(
                     leading: SvgPicture.asset(Assets.imagesSetting),
-                    title: Text('Settings', style: HelperRes.styleMedium16),
+                    title: Text(
+                      'Settings',
+                      style: HelperRes.styleMedium16(context),
+                    ),
                   ),
 
                   SizedBox(height: 10),
                   ListTile(
                     leading: SvgPicture.asset(Assets.imagesLogout),
-                    title: Text('Logout', style: HelperRes.styleMedium16),
+                    title: Text(
+                      'Logout',
+                      style: HelperRes.styleMedium16(context),
+                    ),
                   ),
                   SizedBox(height: 46),
                 ],

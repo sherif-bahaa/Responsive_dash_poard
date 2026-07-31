@@ -13,13 +13,24 @@ class UserInfoListTile extends StatelessWidget {
   });
   @override
   Widget build(BuildContext context) {
-    return Card(
-      color: Color(0xFFFAFAFA),
-      elevation: 0,
-      child: ListTile(
-        leading: SvgPicture.asset(image),
-        title: Text(title, style: HelperRes.styleSemiBold16),
-        subtitle: Text(subtitle, style: HelperRes.styleRegular14),
+    return Padding(
+      padding: const EdgeInsets.only(top: 30.0),
+      child: Card(
+        color: Color(0xFFFAFAFA),
+        elevation: 0,
+        child: ListTile(
+          leading: SvgPicture.asset(image),
+          title: FittedBox(
+            alignment: Alignment.centerLeft,
+            fit: BoxFit.scaleDown,
+            child: Text(title, style: HelperRes.styleSemiBold16(context)),
+          ),
+          subtitle: FittedBox(
+            alignment: Alignment.centerLeft,
+            fit: BoxFit.scaleDown,
+            child: Text(subtitle, style: HelperRes.styleRegular14(context)),
+          ),
+        ),
       ),
     );
   }

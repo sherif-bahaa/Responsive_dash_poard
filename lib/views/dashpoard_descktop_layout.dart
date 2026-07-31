@@ -11,11 +11,17 @@ class DashpoardDescktopLayout extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        Expanded(child: const CustomeDrawer()),
+        Expanded(flex: 2, child: const CustomeDrawer()),
         SizedBox(width: 16),
-        Expanded(flex: 3, child: AllExpensesAndQuickInvoice()),
+        Expanded(flex: 4, child: AllExpensesAndQuickInvoice()),
         SizedBox(width: 16),
-        Expanded(flex: 2, child: const MyCardsAndIncome()),
+        Expanded(
+          flex: 3,
+          child: Padding(
+            padding: const EdgeInsets.only(top: 35.0),
+            child: const MyCardsAndIncome(),
+          ),
+        ),
         SizedBox(width: 16),
       ],
     );

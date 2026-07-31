@@ -52,7 +52,7 @@ class TransactionHistory extends StatelessWidget {
           padding: const EdgeInsets.only(left: 16),
           child: Text(
             "13 April 2022",
-            style: HelperRes.styleRegular16.copyWith(color: Color(0xFFAAAAAA)),
+            style: HelperRes.styleRegular16(context).copyWith(color: Color(0xFFAAAAAA)),
           ),
         ),
         const SizedBox(height: 8),
@@ -94,15 +94,15 @@ class CustomListTile extends StatelessWidget {
       child: ListTile(
         title: Text(
           text,
-          style: HelperRes.styleSemiBold16.copyWith(color: Color(0xFF064061)),
+          style: HelperRes.styleSemiBold16(context).copyWith(color: Color(0xFF064061)),
         ),
         subtitle: Text(
           subtitle,
-          style: HelperRes.styleRegular16.copyWith(color: Color(0xFFAAAAAA)),
+          style: HelperRes.styleRegular16(context).copyWith(color: Color(0xFFAAAAAA)),
         ),
         trailing: Text(
           '\$${price}',
-          style: HelperRes.styleSemiBold20.copyWith(
+          style: HelperRes.styleSemiBold20(context).copyWith(
             color: index == 0 ? Colors.red : Colors.green,
           ),
         ),

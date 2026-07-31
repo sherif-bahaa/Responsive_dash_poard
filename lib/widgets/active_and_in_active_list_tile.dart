@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:restext/core/helper_res.dart';
@@ -13,7 +12,14 @@ class InActiveListTile extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListTile(
       leading: SvgPicture.asset(drawerItemModel.image),
-      title: Text(drawerItemModel.title, style: HelperRes.styleMedium16),
+      title: FittedBox(
+        fit: BoxFit.scaleDown,
+        alignment: Alignment.centerLeft,
+        child: Text(
+          drawerItemModel.title,
+          style: HelperRes.styleMedium16(context),
+        ),
+      ),
     );
   }
 }
@@ -27,7 +33,14 @@ class ActiveListTile extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListTile(
       leading: SvgPicture.asset(drawerItemModel.image),
-      title: Text(drawerItemModel.title, style: HelperRes.styleBold16),
+      title: FittedBox(
+        fit: BoxFit.scaleDown,
+        alignment: Alignment.centerLeft,
+        child: Text(
+          drawerItemModel.title,
+          style: HelperRes.styleBold16(context),
+        ),
+      ),
       trailing: Container(
         width: 5,
 

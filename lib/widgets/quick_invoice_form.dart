@@ -44,9 +44,9 @@ class QuickInvoiceForm extends StatelessWidget {
             children: [
               Expanded(
                 child: Center(
-                  child: const Text(
+                  child:  Text(
                     "Add More Details",
-                    style: HelperRes.styleBold16,
+                    style: HelperRes.styleBold16(context),
                   ),
                 ),
               ),

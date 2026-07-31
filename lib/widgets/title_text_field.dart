@@ -17,7 +17,7 @@ class TitleTextField extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(title, style: HelperRes.styleSemiBold16),
+          Text(title, style: HelperRes.styleSemiBold16(context)),
           CustomeTextFaild(hintText: hintText),
         ],
       ),

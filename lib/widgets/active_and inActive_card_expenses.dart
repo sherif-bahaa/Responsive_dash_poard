@@ -44,14 +44,14 @@ class ActiveCardExpenses extends StatelessWidget {
                     const SizedBox(height: 34),
                     Text(
                       cardInfo.title,
-                      style: HelperRes.styleSemiBold16.copyWith(
+                      style: HelperRes.styleSemiBold16(context).copyWith(
                         color: Colors.white,
                       ),
                     ),
                     const SizedBox(height: 8),
                     Text(
                       cardInfo.date,
-                      style: HelperRes.styleRegular14.copyWith(
+                      style: HelperRes.styleRegular14(context).copyWith(
                         color: Colors.white,
                       ),
                     ),
@@ -60,7 +60,7 @@ class ActiveCardExpenses extends StatelessWidget {
                       padding: const EdgeInsets.only(bottom: 16.0),
                       child: Text(
                         cardInfo.price,
-                        style: HelperRes.styleSemiBold20.copyWith(
+                        style: HelperRes.styleSemiBold20(context).copyWith(
                           color: Colors.white,
                         ),
                       ),
@@ -111,15 +111,15 @@ class InActiveExpensesItem extends StatelessWidget {
                 child: Column(
                   children: [
                     const SizedBox(height: 34),
-                    Text(cardInfo.title, style: HelperRes.styleSemiBold16),
+                    Text(cardInfo.title, style: HelperRes.styleSemiBold16(context)),
                     const SizedBox(height: 8),
-                    Text(cardInfo.date, style: HelperRes.styleRegular14),
+                    Text(cardInfo.date, style: HelperRes.styleRegular14(context)),
                     const SizedBox(height: 8),
                     Padding(
                       padding: const EdgeInsets.only(bottom: 16.0),
                       child: Text(
                         cardInfo.price,
-                        style: HelperRes.styleSemiBold20.copyWith(
+                        style: HelperRes.styleSemiBold20(context).copyWith(
                           color: const Color.fromARGB(255, 93, 177, 237),
                         ),
                       ),

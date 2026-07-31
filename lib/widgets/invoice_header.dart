@@ -12,7 +12,7 @@ class InvoiceHeader extends StatelessWidget {
     return ListTile(
       title: Text(
         'Quick Invoice',
-        style: HelperRes.styleBold16.copyWith(color: Colors.black),
+        style: HelperRes.styleBold16(context).copyWith(color: Colors.black),
       ),
       trailing: CircleAvatar(
         backgroundColor: const Color.fromARGB(255, 243, 243, 243),
